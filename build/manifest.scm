@@ -1,4 +1,5 @@
-;; SPDX-License-Identifier: AGPL-3.0-or-later
+;; SPDX-License-Identifier: MPL-2.0
+;; Copyright (c) 2026 Jonathan D.A. Jewell <j.d.a.jewell@open.ac.uk>
 ;;
 ;; Development toolchain for enaction-engine.
 ;; idris2 comes from the estate channel (see channels.scm); the rest from Guix.

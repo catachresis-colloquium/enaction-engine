@@ -1,6 +1,8 @@
-;; SPDX-License-Identifier: AGPL-3.0-or-later
+;; SPDX-License-Identifier: MPL-2.0
+;; Copyright (c) 2026 Jonathan D.A. Jewell <j.d.a.jewell@open.ac.uk>
 ;;
-;; Pinned channels for the enaction-engine toolchain (Idris2 0.7.0, Zig).
+;; Channels for the enaction-engine toolchain (Idris2 0.7.0, Zig): guix tracks its
+;; authenticated branch head; the estate channel is pinned by commit.
 ;; Use with:  guix time-machine -C build/channels.scm -- shell -m build/manifest.scm
 ;;
 ;; Both channels carry their *introduction*, so `guix pull`/`time-machine`
